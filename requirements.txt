@@ -1,0 +1,5 @@
+discord.py[voice]
+groq
+python-dotenv
+PyNaCl
+SpeechRecognition
